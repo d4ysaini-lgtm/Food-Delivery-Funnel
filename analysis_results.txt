@@ -1,0 +1,5 @@
+Funnel: {'app_open': 180000, 'menu_view': 140440, 'add_to_cart': 64859, 'checkout': 41465, 'order_placed': 35897}
+Cart->checkout drop-off: 36.1%
+D7 retention: 4.8%, D30 retention: 18.2%
+AB: ctrl 56.17% (n=10831), trt 58.90% (n=10908), lift +2.7pp, z=4.07, p=4.68e-05
+Incremental: 1,770 orders/qtr, Rs.0.08 Cr/qtr
